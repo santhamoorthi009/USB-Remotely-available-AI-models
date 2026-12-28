@@ -1,0 +1,17 @@
+# Ignore large AI model weights
+models/
+*.gguf
+*.bin
+*.safetensors
+
+# Ignore llama.cpp, CUDA, Vulkan, and cloudflared binaries/archives
+*.exe
+*.dll
+*.zip
+*.7z
+*.tar.gz
+
+# Ignore local runtime logs & temporary files
+*.log
+*.tmp
+*.bak
